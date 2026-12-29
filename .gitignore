@@ -1,0 +1,23 @@
+# Environment variable
+.env
+.env.*
+!.env.example
+#python
+__pychache__/
+*.pyc
+.venv/
+venv/
+#javascriptdependencies
+node_modules/
+#buildoutput
+dist/
+build/
+#Private files
+uploads/
+certificates/
+ml-model/data/
+#Juypter temprorary files
+.ipynb_checkpoints/
+#Operating system files
+.DS_Store
+Thumbs.db
