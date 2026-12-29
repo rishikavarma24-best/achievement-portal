@@ -1,14 +1,17 @@
 # Student Teacher Achievement Portal
-An independent full-stack development porject for 
+
+An independent full-stack development porject for
 managing and verifying student and faculty achievements
 
 ## Project Objective
-To simplify achievement submission, certificates 
+
+To simplify achievement submission, certificates
 management and verification through a centralized web application.
 
 ## Planned Features
+
 - STudent and faulty dashboard
-- Certificates uploading 
+- Certificates uploading
 - Automated certificate information extraction
 - Achievement verification
 - Role-based authentication
@@ -29,3 +32,9 @@ management and verification through a centralized web application.
 - Develop the ability to independently build,
   debug and deploy applications without relying
   on AI-generated code.
+
+## Development Progress
+
+- completed frontend fundamentals
+- Created initial project structure
+- Learned Git and Github Fundamentals
